@@ -2,7 +2,7 @@ from datetime import date, timedelta
 
 from odoo import _, api, fields, models
 from odoo.exceptions import UserError
-from odoo.fields import Domain
+from odoo.fields import Date, Domain
 from odoo.tools import float_round, format_list
 from odoo.tools.misc import format_date
 
@@ -51,6 +51,20 @@ class AccountTaxClosingWizard(models.TransientModel):
     rounding_loss_account_id = fields.Many2one(
         'account.account', string='Rounding Loss Account', check_company=True,
         default=lambda self: self.env.company.om_tax_rounding_loss_account_id)
+
+    @api.model
+    def default_get(self, fields):
+        res = super().default_get(fields)
+        # the closing entry of the period is posted, the period still open: what is left is to lock it
+        if 'step' in fields and 'default_step' not in self.env.context and res.get('date_to'):
+            company = self.env['res.company'].browse(res.get('company_id')) or self.env.company
+            date_to = Date.to_date(res['date_to'])
+            lock_date = company.with_context(ignore_exceptions=True).user_tax_lock_date
+            if (not lock_date or lock_date < date_to) and self.env['account.move'].search_count([
+                    ('company_id', '=', company.id), ('om_tax_closing_date', '=', date_to),
+                    ('state', '=', 'posted')], limit=1):
+                res['step'] = 'lock'
+        return res
 
     def _tax_lock_date(self):
         """ The tax lock date of the company, the one of its parent companies included, as Odoo applies it """
@@ -185,8 +199,12 @@ class AccountTaxClosingWizard(models.TransientModel):
                 raise UserError(_('Close the taxes of %s for this period first.',
                                   format_list(self.env, open_branches.mapped('name'))))
         if self.step == 'lock':
-            if not self._closing_moves():
+            closings = self._closing_moves()
+            if not closings:
                 raise UserError(_('Create the closing entry of the period first.'))
+            if closings.filtered(lambda move: move.state != 'posted'):
+                raise UserError(_('Post the closing entry of the period first: the period is locked once its '
+                                  'closing is booked.'))
             self.company_id.sudo().tax_lock_date = self.date_to
             return {'type': 'ir.actions.act_window_close'}
         if self._closing_moves():
