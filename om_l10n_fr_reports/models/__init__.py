@@ -3,3 +3,4 @@ from . import report_bilan
 from . import report_income
 from . import report_ca3
 from . import res_company
+from . import tax_closing

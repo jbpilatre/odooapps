@@ -45,6 +45,21 @@ class AccountTaxClosingWizard(models.TransientModel):
         default=lambda self: self.env.company.om_tax_closing_rounding,
         help="The tax owed or to be refunded is rounded to this unit (1.0 for whole units), the difference going "
              "to the rounding accounts. 0 for no rounding.")
+    fiscal_rounding = fields.Boolean(compute='_compute_fiscal_rounding')
+
+    @api.depends('company_id.account_fiscal_country_id')
+    def _compute_fiscal_rounding(self):
+        for wizard in self:
+            wizard.fiscal_rounding = wizard._om_uses_fiscal_rounding()
+
+    def _om_uses_fiscal_rounding(self):
+        self.ensure_one()
+        return False
+
+    def _om_should_round_tax_balance(self):
+        self.ensure_one()
+        return self._om_uses_fiscal_rounding() or self.rounding > 0
+
     rounding_gain_account_id = fields.Many2one(
         'account.account', check_company=True,
         default=lambda self: self.env.company.om_tax_rounding_gain_account_id)
@@ -148,6 +163,10 @@ class AccountTaxClosingWizard(models.TransientModel):
             ('state', '!=', 'cancel'),
         ])
 
+    def _om_rounded_tax_balance(self, net, carried):
+        self.ensure_one()
+        return self.company_id.currency_id.round(float_round(net, precision_rounding=self.rounding))
+
     def _prepare_move_lines(self):
         self.ensure_one()
         currency = self.company_id.currency_id
@@ -162,14 +181,15 @@ class AccountTaxClosingWizard(models.TransientModel):
             lines.append({'name': label, 'account_id': account.id, 'balance': -balance})
         if not lines:
             raise UserError(_('No tax is due on the period: there is nothing to close.'))
+        carried = 0.0
         if self.carry_credit:
             carried = currency.round(self._carried_credit())
             if not currency.is_zero(carried):
                 net += carried
                 lines.append({'name': self.env._('Tax credit carried forward'),
                               'account_id': self.receivable_account_id.id, 'balance': -carried})
-        if self.rounding > 0:
-            rounded = currency.round(float_round(net, precision_rounding=self.rounding))
+        if self._om_should_round_tax_balance():
+            rounded = self._om_rounded_tax_balance(net, carried)
             difference = currency.round(net - rounded)
             if not currency.is_zero(difference):
                 # a debit left is a loss: less tax refunded or more tax owed

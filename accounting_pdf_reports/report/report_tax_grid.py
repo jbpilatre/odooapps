@@ -190,7 +190,11 @@ class _Evaluator:
         domain = [('target_report_expression_id', '=', expression.id), ('company_id', '=', self.company.id),
                   ('date', '<=', date_to)]
         if expression.formula == 'most_recent':
-            value = self.env['account.report.external.value'].search(domain, order='date desc, id desc', limit=1)
+            External = self.env['account.report.external.value']
+            if 'om_tax_return_id' in External._fields and expression.label.startswith('_applied_carryover_'):
+                domain = Domain(domain) & (Domain('om_tax_return_id', '=', False) |
+                                           Domain('date', '=', self.date_from))
+            value = External.search(domain, order='date desc, id desc', limit=1)
             return value.value
         if date_from:
             domain.append(('date', '>=', date_from))
