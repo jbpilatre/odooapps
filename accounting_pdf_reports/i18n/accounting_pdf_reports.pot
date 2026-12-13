@@ -4,10 +4,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 20.0-20261211\n"
+"Project-Id-Version: Odoo Server 20.0-20261212\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-12 11:32+0000\n"
-"PO-Revision-Date: 2026-12-12 11:32+0000\n"
+"POT-Creation-Date: 2026-12-13 03:09+0000\n"
+"PO-Revision-Date: 2026-12-13 03:09+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -1224,6 +1224,11 @@ msgid "Financing Activities"
 msgstr ""
 
 #. module: accounting_pdf_reports
+#: model:ir.model.fields,field_description:accounting_pdf_reports.field_account_tax_closing_wizard__fiscal_rounding
+msgid "Fiscal Rounding"
+msgstr ""
+
+#. module: accounting_pdf_reports
 #: model:ir.model.fields,field_description:accounting_pdf_reports.field_account_financial_report__earnings_period
 msgid "Fiscal Years"
 msgstr ""
@@ -2368,12 +2373,6 @@ msgstr ""
 #. odoo-python
 #: code:addons/accounting_pdf_reports/wizard/account_tax_closing.py:0
 msgid "Tax credit carried forward"
-msgstr ""
-
-#. module: accounting_pdf_reports
-#. odoo-python
-#: code:addons/accounting_pdf_reports/wizard/account_tax_closing.py:0
-msgid "Tax credit to carry forward"
 msgstr ""
 
 #. module: accounting_pdf_reports
