@@ -2,10 +2,12 @@
     'name': 'France - Financial Statements (Bilan, Compte de résultat, CA3)',
     'version': '20.0.1.0.0',
     'category': 'Accounting/Localizations',
-    'summary': 'French Bilan and Compte de résultat in the layout of the Plan Comptable Général, and the lines of '
-               'the 3310-CA3 VAT return, on screen with drill-down and in PDF',
-    'author': 'Odoo Mates',
+    'summary': 'French Bilan and Compte de résultat in the layout of the Plan Comptable Général, '
+               '3310-CA3 VAT reporting with drill-down and PDF export, '
+               'VAT credit allocation and tax closing',
+    'author': 'Odoo Mates, Joachim Buron Pilâtre',
     'maintainer': 'Odoo Mates',
+    'support': 'odoomates@gmail.com',
     'support': 'odoomates@gmail.com',
     'license': 'LGPL-3',
     'images': ['static/description/banner.gif'],
