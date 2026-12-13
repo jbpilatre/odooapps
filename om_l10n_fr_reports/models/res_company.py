@@ -42,6 +42,16 @@ class ResCompany(models.Model):
             account = chart.ref(xmlid, raise_if_not_found=False)
             if name in self._fields and account:
                 accounts[name] = account
+        # Prefer existing PCG accounts; never create or replace a configured account.
+        for name, codes in {
+            'fr_refund_account_id': ('445830', '44583'),
+            'fr_similar_tax_account_id': ('445580', '44558'),
+        }.items():
+            for code in codes:
+                account = self._om_prefill_account(code)
+                if account:
+                    accounts[name] = account
+                    break
         values.update(accounts)
         for name, (value, needed) in FRENCH_OPTIONS.items():
             # an option is turned on only with the accounts it books on, set or proposed

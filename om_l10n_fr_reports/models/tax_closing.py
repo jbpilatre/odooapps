@@ -15,9 +15,10 @@ class AccountTaxClosingWizard(models.TransientModel):
     def default_get(self, field_names):
         values = super().default_get(field_names)
         company = self.env['res.company'].browse(values.get('company_id')) or self.env.company
+        proposed = company._om_prefill_values() if company.account_fiscal_country_id.code == "FR" else {}
         for name in self._fr_destination_fields():
             if name in field_names and name not in values:
-                values[name] = company[name].id
+                values[name] = (company[name] or proposed.get(name) or self.env["account.account"]).id
         return values
 
     def _fr_destination_fields(self):
