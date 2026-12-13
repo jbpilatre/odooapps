@@ -167,6 +167,15 @@ class AccountTaxClosingWizard(models.TransientModel):
         self.ensure_one()
         return self.company_id.currency_id.round(float_round(net, precision_rounding=self.rounding))
 
+    def _om_tax_destination_lines(self, net, carried):
+        self.ensure_one()
+        if self._om_should_round_tax_balance():
+            net = self._om_rounded_tax_balance(net, carried)
+        if self.company_id.currency_id.is_zero(net):
+            return []
+        account = self.receivable_account_id if net > 0 else self.payable_account_id
+        return [{'name': self._closing_ref(), 'account_id': account.id, 'balance': net}]
+
     def _prepare_move_lines(self):
         self.ensure_one()
         currency = self.company_id.currency_id
@@ -188,21 +197,16 @@ class AccountTaxClosingWizard(models.TransientModel):
                 net += carried
                 lines.append({'name': self.env._('Tax credit carried forward'),
                               'account_id': self.receivable_account_id.id, 'balance': -carried})
-        if self._om_should_round_tax_balance():
-            rounded = self._om_rounded_tax_balance(net, carried)
-            difference = currency.round(net - rounded)
-            if not currency.is_zero(difference):
-                # a debit left is a loss: less tax refunded or more tax owed
-                account = self.rounding_loss_account_id if difference > 0 else self.rounding_gain_account_id
-                if not account:
-                    raise UserError(self.env._('Choose the rounding gain and loss accounts to round the tax due.'))
-                lines.append({'name': self.env._('Rounding of the tax due'), 'account_id': account.id,
-                              'balance': difference})
-                net = rounded
-        if not currency.is_zero(net):
-            # a debit left (net > 0) is tax to be refunded, a credit (net < 0) tax owed
-            account = self.receivable_account_id if net > 0 else self.payable_account_id
-            lines.append({'name': label, 'account_id': account.id, 'balance': net})
+        destinations = self._om_tax_destination_lines(net, carried)
+        rounded = currency.round(sum(line['balance'] for line in destinations))
+        difference = currency.round(net - rounded)
+        if not currency.is_zero(difference):
+            account = self.rounding_loss_account_id if difference > 0 else self.rounding_gain_account_id
+            if not account:
+                raise UserError(self.env._('Choose the rounding gain and loss accounts to round the tax due.'))
+            lines.append({'name': self.env._('Rounding of the tax due'), 'account_id': account.id,
+                          'balance': difference})
+        lines.extend(destinations)
         return lines
 
     def action_close(self):

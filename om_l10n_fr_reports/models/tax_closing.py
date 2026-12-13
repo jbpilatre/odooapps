@@ -1,10 +1,33 @@
-from odoo import models
+from odoo import api, fields, models
 from odoo.exceptions import UserError
 from .report_ca3 import _Ca3Evaluator
 
 
 class AccountTaxClosingWizard(models.TransientModel):
     _inherit = 'account.tax.closing.wizard'
+
+    fr_refund_account_id = fields.Many2one('account.account', string='VAT Refund Account', check_company=True)
+    fr_similar_tax_account_id = fields.Many2one('account.account', string='Similar Taxes Payable Account', check_company=True)
+    fr_excise_payable_account_id = fields.Many2one('account.account', string='Energy Excise Payable Account', check_company=True)
+    fr_excise_refund_account_id = fields.Many2one('account.account', string='Energy Excise Refund Account', check_company=True)
+
+    @api.model
+    def default_get(self, field_names):
+        values = super().default_get(field_names)
+        company = self.env['res.company'].browse(values.get('company_id')) or self.env.company
+        for name in self._fr_destination_fields():
+            if name in field_names and name not in values:
+                values[name] = company[name].id
+        return values
+
+    def _fr_destination_fields(self):
+        return ('fr_refund_account_id', 'fr_similar_tax_account_id', 'fr_excise_payable_account_id', 'fr_excise_refund_account_id')
+
+    def action_close(self):
+        result = super().action_close()
+        if self.step != 'lock' and self._om_uses_fiscal_rounding():
+            self.company_id.sudo().write({name: self[name].id for name in self._fr_destination_fields()})
+        return result
 
     def _om_uses_fiscal_rounding(self):
         self.ensure_one()
@@ -14,11 +37,11 @@ class AccountTaxClosingWizard(models.TransientModel):
             and not self.company_id.child_ids
         ) or super()._om_uses_fiscal_rounding()
 
-    def _om_rounded_tax_balance(self, net, carried):
+    def _om_tax_destination_lines(self, net, carried):
         self.ensure_one()
         if (self.company_id.account_fiscal_country_id.code != 'FR'
                 or self.company_id.parent_id or self.company_id.child_ids):
-            return super()._om_rounded_tax_balance(net, carried)
+            return super()._om_tax_destination_lines(net, carried)
         report = self.env.ref('l10n_fr_account.tax_report')
         self.env.flush_all()
         options = {
@@ -37,8 +60,31 @@ class AccountTaxClosingWizard(models.TransientModel):
         if (any(currency.compare_amounts(value, 0) < 0 for value in (credit, refund, aa))
                 or currency.compare_amounts(refund + aa, credit) > 0):
             raise UserError(self.env._('CA3: boxes 26 and AA must be non-negative and their sum cannot exceed box 25.'))
-        if any(not currency.is_zero(box(code)) for code in ('box_26_external', 'box_AA')):
-            raise UserError(self.env._('Review the refund or credit allocation before closing the CA3.'))
-        # The CA3 applies fiscal rounding to its individual boxes. Accounting
-        # amounts are rounded per transaction and need not match unrounded CA3 formulas.
-        return currency.round(box('box_27') - box('box_32'))
+        if any(not currency.is_zero(box(code)) for code in ('box_AA', 'box_AB', 'box_Y6')):
+            raise UserError(self.env._('VAT group allocations are not supported by this closing.'))
+        if currency.compare_amounts(box('box_32'), box('box_28') + box('box_29') + box('box_Z5')):
+            raise UserError(self.env._('Review the CA3 total payable before closing.'))
+        destinations = []
+        for code, amount, account in (
+            ('26', refund, self.fr_refund_account_id),
+            ('27', box('box_27'), self.receivable_account_id),
+            ('28', -box('box_28'), self.payable_account_id),
+            ('29', -box('box_29'), self.fr_similar_tax_account_id),
+            ('Z5', -box('box_Z5'), self.fr_excise_payable_account_id),
+            ('Y5', box('box_Y5'), self.fr_excise_refund_account_id),
+        ):
+            if currency.is_zero(amount):
+                continue
+            if not account:
+                raise UserError(self.env._('Choose the destination account for CA3 box %s.', code))
+            if code != '27' and account == self.receivable_account_id:
+                raise UserError(self.env._('Use a separate account from the VAT credit carried forward for CA3 box %s.', code))
+            destinations.append({'name': self.env._('CA3 box %s', code),
+                                 'account_id': account.id, 'balance': currency.round(amount)})
+        return destinations
+
+    def _om_rounded_tax_balance(self, net, carried):
+        if not self._om_uses_fiscal_rounding():
+            return super()._om_rounded_tax_balance(net, carried)
+        return self.company_id.currency_id.round(sum(
+            line['balance'] for line in self._om_tax_destination_lines(net, carried)))

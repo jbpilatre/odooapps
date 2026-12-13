@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="fr_tax_closing_destination_accounts" model="ir.ui.view">
+        <field name="name">account.tax.closing.wizard.fr.destinations</field>
+        <field name="model">account.tax.closing.wizard</field>
+        <field name="inherit_id" ref="accounting_pdf_reports.account_tax_closing_wizard_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form/footer" position="before">
+                <group string="CA3 Destination Accounts" invisible="not fiscal_rounding or step == 'lock'">
+                    <field name="fr_refund_account_id"/>
+                    <field name="fr_similar_tax_account_id"/>
+                    <field name="fr_excise_payable_account_id"/>
+                    <field name="fr_excise_refund_account_id"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>

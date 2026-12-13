@@ -13,6 +13,7 @@
     'depends': ['l10n_fr_account', 'om_dynamic_reports'],
     'data': [
         'views/menu.xml',
+        'views/tax_closing.xml',
     ],
     'post_init_hook': '_post_init_hook',
 }
