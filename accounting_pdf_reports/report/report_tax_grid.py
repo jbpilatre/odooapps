@@ -184,8 +184,7 @@ class _Evaluator:
             total += (-1 if sign == '-' else 1) * sum(balances)
         return total
 
-    def _external_engine(self, expression):
-        # the values typed in the tax return of Enterprise; none in Community unless imported
+    def _external_domain(self, expression):
         date_from, date_to = self._dates(expression.date_scope)
         domain = [('target_report_expression_id', '=', expression.id), ('company_id', '=', self.company.id),
                   ('date', '<=', date_to)]
@@ -194,11 +193,16 @@ class _Evaluator:
             if 'om_tax_return_id' in External._fields and expression.label.startswith('_applied_carryover_'):
                 domain = Domain(domain) & (Domain('om_tax_return_id', '=', False) |
                                            Domain('date', '=', self.date_from))
-            value = External.search(domain, order='date desc, id desc', limit=1)
-            return value.value
-        if date_from:
+        elif date_from:
             domain.append(('date', '>=', date_from))
-        return sum(self.env['account.report.external.value'].search(domain).mapped('value'))
+        return domain
+
+    def _external_engine(self, expression):
+        External = self.env['account.report.external.value']
+        domain = self._external_domain(expression)
+        if expression.formula == 'most_recent':
+            return External.search(domain, order='date desc, id desc', limit=1).value
+        return sum(External.search(domain).mapped('value'))
 
     # the totals ---------------------------------------------------------------------------------------------
 

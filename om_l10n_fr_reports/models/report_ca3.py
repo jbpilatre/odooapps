@@ -22,10 +22,22 @@ class _Ca3Evaluator(_Evaluator):
         self.carried_expression = self.by_code.get((report.id, *CARRIED_CREDIT))
 
     def _external_engine(self, expression):
-        value = super()._external_engine(expression)
-        if expression == self.carried_expression and not value:
-            return self.carried_credit
-        return value
+        if expression != self.carried_expression:
+            return super()._external_engine(expression)
+        # Do not revive an older credit when a previous return is reopened.
+        if 'om.tax.return' in self.env:
+            previous_draft = self.env['om.tax.return'].search_count([
+                ('company_id', '=', self.company.id),
+                ('report_id', '=', self.report.id),
+                ('date_to', '<', self.date_from),
+                ('state', '=', 'draft'),
+            ], limit=1)
+            if previous_draft:
+                return 0.0
+        # A stored zero is a value, not the absence of a carryover.
+        External = self.env['account.report.external.value']
+        value = External.search(self._external_domain(expression), order='date desc, id desc', limit=1)
+        return value.value if value else self.carried_credit
 
 
 class OmL10nFrCa3(models.AbstractModel):
