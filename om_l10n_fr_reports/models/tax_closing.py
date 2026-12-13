@@ -33,6 +33,10 @@ class AccountTaxClosingWizard(models.TransientModel):
         currency = self.company_id.currency_id
         if currency.compare_amounts(box('box_22'), carried):
             raise UserError(self.env._('The CA3 carryover differs from the accounting credit. Review the previous return first.'))
+        credit, refund, aa = (box(code) for code in ('box_25', 'box_26_external', 'box_AA'))
+        if (any(currency.compare_amounts(value, 0) < 0 for value in (credit, refund, aa))
+                or currency.compare_amounts(refund + aa, credit) > 0):
+            raise UserError(self.env._('CA3: boxes 26 and AA must be non-negative and their sum cannot exceed box 25.'))
         if any(not currency.is_zero(box(code)) for code in ('box_26_external', 'box_AA')):
             raise UserError(self.env._('Review the refund or credit allocation before closing the CA3.'))
         # The CA3 applies fiscal rounding to its individual boxes. Accounting
