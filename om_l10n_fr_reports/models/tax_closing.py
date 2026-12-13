@@ -6,10 +6,10 @@ from .report_ca3 import _Ca3Evaluator
 class AccountTaxClosingWizard(models.TransientModel):
     _inherit = 'account.tax.closing.wizard'
 
-    fr_refund_account_id = fields.Many2one('account.account', string='VAT Refund Account', check_company=True)
-    fr_similar_tax_account_id = fields.Many2one('account.account', string='Similar Taxes Payable Account', check_company=True)
-    fr_excise_payable_account_id = fields.Many2one('account.account', string='Energy Excise Payable Account', check_company=True)
-    fr_excise_refund_account_id = fields.Many2one('account.account', string='Energy Excise Refund Account', check_company=True)
+    fr_refund_account_id = fields.Many2one('account.account', string='VAT Refund', check_company=True)
+    fr_similar_tax_account_id = fields.Many2one('account.account', string='Similar Taxes Payable', check_company=True)
+    fr_excise_payable_account_id = fields.Many2one('account.account', string='Energy Excise Payable', check_company=True)
+    fr_excise_refund_account_id = fields.Many2one('account.account', string='Energy Excise Refund', check_company=True)
 
     @api.model
     def default_get(self, field_names):
@@ -51,6 +51,24 @@ class AccountTaxClosingWizard(models.TransientModel):
         }
         env = self.with_company(self.company_id).env
         evaluator = _Ca3Evaluator(env, report, options, carried_credit=carried)
+
+        # Use the adjusted figures of the associated tax return.
+        return_id = self.env.context.get('om_tax_return_id')
+        if return_id and 'om.tax.return' in env:
+            tax_return = env['om.tax.return'].browse(return_id).exists()
+            if not tax_return or (
+                tax_return.company_id != self.company_id
+                or tax_return.report_id != report
+                or tax_return.date_from != self.date_from
+                or tax_return.date_to != self.date_to
+            ):
+                raise UserError(self.env._(
+                    'The closing period differs from the tax return.'))
+
+            evaluator.apply_tax_return(
+                tax_return, use_stored=True,
+            )
+
         def box(code):
             return evaluator._term(report.id, code, 'balance') or 0.0
 
@@ -65,6 +83,14 @@ class AccountTaxClosingWizard(models.TransientModel):
             raise UserError(self.env._('VAT group allocations are not supported by this closing.'))
         if currency.compare_amounts(box('box_32'), box('box_28') + box('box_29') + box('box_Z5')):
             raise UserError(self.env._('Review the CA3 total payable before closing.'))
+        labels = {
+            '26': self.env._('VAT refund requested'),
+            '27': self.env._('VAT credit carried forward'),
+            '28': self.env._('VAT payable'),
+            '29': self.env._('Similar taxes payable'),
+            'Z5': self.env._('Energy excise payable'),
+            'Y5': self.env._('Energy excise refund'),
+        }
         destinations = []
         for code, amount, account in (
             ('26', refund, self.fr_refund_account_id),
@@ -80,7 +106,7 @@ class AccountTaxClosingWizard(models.TransientModel):
                 raise UserError(self.env._('Choose the destination account for CA3 box %s.', code))
             if code != '27' and account == self.receivable_account_id:
                 raise UserError(self.env._('Use a separate account from the VAT credit carried forward for CA3 box %s.', code))
-            destinations.append({'name': self.env._('CA3 box %s', code),
+            destinations.append({'name': labels[code],
                                  'account_id': account.id, 'balance': currency.round(amount)})
         return destinations
 

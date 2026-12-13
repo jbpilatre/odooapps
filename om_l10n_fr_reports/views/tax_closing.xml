@@ -6,11 +6,24 @@
         <field name="inherit_id" ref="accounting_pdf_reports.account_tax_closing_wizard_view"/>
         <field name="arch" type="xml">
             <xpath expr="//form/footer" position="before">
-                <group string="CA3 Destination Accounts" invisible="not fiscal_rounding or step == 'lock'">
-                    <field name="fr_refund_account_id"/>
-                    <field name="fr_similar_tax_account_id"/>
-                    <field name="fr_excise_payable_account_id"/>
-                    <field name="fr_excise_refund_account_id"/>
+                <group string="CA3 Destination Accounts"
+                       invisible="not fiscal_rounding or step == 'lock'">
+                    <div colspan="2"
+                         style="display: grid; grid-template-columns: 40% minmax(0, 1fr); gap: 8px; align-items: center; width: 100%;">
+
+                        <label for="fr_refund_account_id"/>
+                        <field name="fr_refund_account_id" nolabel="1"/>
+
+                        <label for="fr_similar_tax_account_id"/>
+                        <field name="fr_similar_tax_account_id" nolabel="1"/>
+
+                        <label for="fr_excise_payable_account_id"/>
+                        <field name="fr_excise_payable_account_id" nolabel="1"/>
+
+                        <label for="fr_excise_refund_account_id"/>
+                        <field name="fr_excise_refund_account_id" nolabel="1"/>
+
+                    </div>
                 </group>
             </xpath>
         </field>

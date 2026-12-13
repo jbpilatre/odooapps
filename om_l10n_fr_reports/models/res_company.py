@@ -27,10 +27,10 @@ FRENCH_OPTIONS = {
 class ResCompany(models.Model):
     _inherit = 'res.company'
 
-    fr_refund_account_id = fields.Many2one('account.account', string='VAT Refund Account', check_company=True)
-    fr_similar_tax_account_id = fields.Many2one('account.account', string='Similar Taxes Payable Account', check_company=True)
-    fr_excise_payable_account_id = fields.Many2one('account.account', string='Energy Excise Payable Account', check_company=True)
-    fr_excise_refund_account_id = fields.Many2one('account.account', string='Energy Excise Refund Account', check_company=True)
+    fr_refund_account_id = fields.Many2one('account.account', string='VAT Refund', check_company=True)
+    fr_similar_tax_account_id = fields.Many2one('account.account', string='Similar Taxes Payable', check_company=True)
+    fr_excise_payable_account_id = fields.Many2one('account.account', string='Energy Excise Payable', check_company=True)
+    fr_excise_refund_account_id = fields.Many2one('account.account', string='Energy Excise Refund', check_company=True)
 
     def _om_prefill_values(self):
         values = super()._om_prefill_values()
