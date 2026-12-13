@@ -63,8 +63,35 @@ class OmTaxReturn(models.Model):
         if other < 0 or other > credit:
             raise UserError(self.env._('Correct the other allocation first.'))
         current = aa if code == 'box_AA' else refund
-        lines[code].write({'base': self.currency_id.round(max(0, min(current, credit - other)))})
-        # Writing an input box already refreshes dependent totals in the native mixin.
+        line = lines[code]
+        currency = self.currency_id
+        target = currency.round(max(0, min(current, credit - other)))
+
+        adjustments = self.adjustment_ids.filtered(
+            lambda adjustment: adjustment.line_id == line
+        )
+        computed = currency.round(
+            line.books_base + sum(adjustments.mapped('base'))
+        )
+        delta = currency.round(target - computed)
+
+        if not currency.is_zero(delta):
+            if len(adjustments) == 1:
+                adjustments.write({
+                    'base': currency.round(adjustments.base + delta),
+                })
+            else:
+                self.env[self._om_adjustment_model].create({
+                    'return_id': self.id,
+                    'line_id': line.id,
+                    'reason': 'other',
+                    'base': delta,
+                })
+
+        if line.is_manual:
+            line.action_reset_to_computed()
+
+        self._om_refresh()
         self._om_run_checks()
         return True
 
