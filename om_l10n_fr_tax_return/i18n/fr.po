@@ -36,13 +36,13 @@ msgstr "Correction du remboursement possible"
 
 #. module: om_l10n_fr_tax_return
 #. odoo-python
-#: code:addons/om_l10n_fr_tax_return/models/tax_return.py
+#: code:addons/om_l10n_fr_tax_return/models/tax_return.py:0
 msgid "CA3: credit allocations cannot be negative."
 msgstr "CA3 : les affectations du crédit ne peuvent pas être négatives."
 
 #. module: om_l10n_fr_tax_return
 #. odoo-python
-#: code:addons/om_l10n_fr_tax_return/models/tax_return.py
+#: code:addons/om_l10n_fr_tax_return/models/tax_return.py:0
 #, python-format
 msgid ""
 "CA3: boxes 26 and AA exceed the available credit by %(excess)s EUR. Maximum AA: %(aa)s EUR; "
@@ -53,19 +53,19 @@ msgstr ""
 
 #. module: om_l10n_fr_tax_return
 #. odoo-python
-#: code:addons/om_l10n_fr_tax_return/models/tax_return.py
+#: code:addons/om_l10n_fr_tax_return/models/tax_return.py:0
 msgid "Reset the return to draft first."
 msgstr "Remettez d’abord la déclaration en brouillon."
 
 #. module: om_l10n_fr_tax_return
 #. odoo-python
-#: code:addons/om_l10n_fr_tax_return/models/tax_return.py
+#: code:addons/om_l10n_fr_tax_return/models/tax_return.py:0
 msgid "This allocation cannot be corrected automatically."
 msgstr "Cette affectation ne peut pas être corrigée automatiquement."
 
 #. module: om_l10n_fr_tax_return
 #. odoo-python
-#: code:addons/om_l10n_fr_tax_return/models/tax_return.py
+#: code:addons/om_l10n_fr_tax_return/models/tax_return.py:0
 msgid "Correct the other allocation first."
 msgstr "Corrigez d’abord l’autre affectation."
 

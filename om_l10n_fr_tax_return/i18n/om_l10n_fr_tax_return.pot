@@ -34,13 +34,13 @@ msgstr ""
 
 #. module: om_l10n_fr_tax_return
 #. odoo-python
-#: code:addons/om_l10n_fr_tax_return/models/tax_return.py
+#: code:addons/om_l10n_fr_tax_return/models/tax_return.py:0
 msgid "CA3: credit allocations cannot be negative."
 msgstr ""
 
 #. module: om_l10n_fr_tax_return
 #. odoo-python
-#: code:addons/om_l10n_fr_tax_return/models/tax_return.py
+#: code:addons/om_l10n_fr_tax_return/models/tax_return.py:0
 #, python-format
 msgid ""
 "CA3: boxes 26 and AA exceed the available credit by %(excess)s EUR. Maximum AA: %(aa)s EUR; "
@@ -49,19 +49,19 @@ msgstr ""
 
 #. module: om_l10n_fr_tax_return
 #. odoo-python
-#: code:addons/om_l10n_fr_tax_return/models/tax_return.py
+#: code:addons/om_l10n_fr_tax_return/models/tax_return.py:0
 msgid "Reset the return to draft first."
 msgstr ""
 
 #. module: om_l10n_fr_tax_return
 #. odoo-python
-#: code:addons/om_l10n_fr_tax_return/models/tax_return.py
+#: code:addons/om_l10n_fr_tax_return/models/tax_return.py:0
 msgid "This allocation cannot be corrected automatically."
 msgstr ""
 
 #. module: om_l10n_fr_tax_return
 #. odoo-python
-#: code:addons/om_l10n_fr_tax_return/models/tax_return.py
+#: code:addons/om_l10n_fr_tax_return/models/tax_return.py:0
 msgid "Correct the other allocation first."
 msgstr ""
 

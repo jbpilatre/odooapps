@@ -1413,7 +1413,7 @@ msgstr "Clôture de la période fiscale"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/tax_closing.py
+#: code:addons/om_l10n_fr_reports/models/tax_closing.py:0
 msgid "The CA3 carryover differs from the accounting credit. Review the previous return first."
 msgstr "Le report de crédit CA3 diffère du crédit comptable. Vérifiez d’abord la déclaration précédente."
 
@@ -1443,7 +1443,7 @@ msgstr "Compte de remboursement d’accises sur les énergies"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/tax_closing.py
+#: code:addons/om_l10n_fr_reports/models/tax_closing.py:0
 msgid "CA3: boxes 26 and AA must be non-negative and their sum cannot exceed box 25."
 msgstr ""
 "CA3 : les cases 26 et AA doivent être positives ou nulles et leur somme ne peut pas dépasser la "
@@ -1451,33 +1451,33 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/tax_closing.py
+#: code:addons/om_l10n_fr_reports/models/tax_closing.py:0
 msgid "VAT group allocations are not supported by this closing."
 msgstr "Cette liquidation ne prend pas en charge les transferts au groupe TVA."
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/tax_closing.py
+#: code:addons/om_l10n_fr_reports/models/tax_closing.py:0
 msgid "Review the CA3 total payable before closing."
 msgstr "Vérifiez le total à payer de la CA3 avant la liquidation."
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/tax_closing.py
+#: code:addons/om_l10n_fr_reports/models/tax_closing.py:0
 #, python-format
 msgid "Choose the destination account for CA3 box %s."
 msgstr "Choisissez le compte de destination de la case %s de la CA3."
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/tax_closing.py
+#: code:addons/om_l10n_fr_reports/models/tax_closing.py:0
 #, python-format
 msgid "Use a separate account from the VAT credit carried forward for CA3 box %s."
 msgstr "Utilisez un compte distinct du crédit de TVA à reporter pour la case %s de la CA3."
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/tax_closing.py
+#: code:addons/om_l10n_fr_reports/models/tax_closing.py:0
 #, python-format
 msgid "CA3 box %s"
 msgstr "CA3 – case %s"

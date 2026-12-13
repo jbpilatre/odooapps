@@ -1381,7 +1381,7 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/tax_closing.py
+#: code:addons/om_l10n_fr_reports/models/tax_closing.py:0
 msgid "The CA3 carryover differs from the accounting credit. Review the previous return first."
 msgstr ""
 
@@ -1411,39 +1411,39 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/tax_closing.py
+#: code:addons/om_l10n_fr_reports/models/tax_closing.py:0
 msgid "CA3: boxes 26 and AA must be non-negative and their sum cannot exceed box 25."
 msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/tax_closing.py
+#: code:addons/om_l10n_fr_reports/models/tax_closing.py:0
 msgid "VAT group allocations are not supported by this closing."
 msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/tax_closing.py
+#: code:addons/om_l10n_fr_reports/models/tax_closing.py:0
 msgid "Review the CA3 total payable before closing."
 msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/tax_closing.py
+#: code:addons/om_l10n_fr_reports/models/tax_closing.py:0
 #, python-format
 msgid "Choose the destination account for CA3 box %s."
 msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/tax_closing.py
+#: code:addons/om_l10n_fr_reports/models/tax_closing.py:0
 #, python-format
 msgid "Use a separate account from the VAT credit carried forward for CA3 box %s."
 msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/tax_closing.py
+#: code:addons/om_l10n_fr_reports/models/tax_closing.py:0
 #, python-format
 msgid "CA3 box %s"
 msgstr ""
