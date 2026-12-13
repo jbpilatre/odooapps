@@ -6,202 +6,202 @@ msgstr ""
 "POT-Creation-Date: 2026-12-03 20:16+0000\n"
 "PO-Revision-Date: 2026-12-03 20:16+0000\n"
 "Last-Translator: \n"
-"Language-Team: \n"
 "Language: fr\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: \n"
+"Language-Team: \n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_income.py:0
+#: code:addons/om_l10n_fr_reports/models/report_income.py
+#, python-format
 msgid "%(start)s - %(end)s"
 msgstr "%(start)s - %(end)s"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "08 - Standard rate 20 %"
 msgstr "08 - Taux normal 20 %"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "09 - Reduced rate 5.5 %"
 msgstr "09 - Taux réduit 5,5 %"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "1 - OPERATING RESULT (I - II)"
 msgstr "1 - RÉSULTAT D'EXPLOITATION (I - II)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "10 - Standard rate 8.5 % (overseas departments)"
 msgstr "10 - Taux normal 8,5 % (DOM)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "11 - Reduced rate 2.1 %"
 msgstr "11 - Taux réduit 2,1 %"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "13 - Former rates"
 msgstr "13 - Anciens taux"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "14 - Operations taxable at a special rate"
 msgstr "14 - Opérations imposables à un taux particulier"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "15 - Previously deducted VAT to be repaid"
 msgstr "15 - TVA antérieurement déduite à reverser"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "16 - Total gross VAT due"
 msgstr "16 - Total de la TVA brute due"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "17 - Of which VAT on intra-Community acquisitions"
 msgstr "17 - Dont TVA sur acquisitions intracommunautaires"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "18 - Of which VAT on operations to Monaco"
 msgstr "18 - Dont TVA sur opérations à destination de Monaco"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "19 - Goods constituting fixed assets"
 msgstr "19 - Biens constituant des immobilisations"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "2 - FINANCIAL RESULT (V - VI)"
 msgstr "2 - RÉSULTAT FINANCIER (V - VI)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "20 - Other goods and services"
 msgstr "20 - Autres biens et services"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "21 - Other VAT to deduct"
 msgstr "21 - Autre TVA à déduire"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "22 - Credit carried forward from line 27 of the previous return"
-msgstr ""
-"22 - Report du crédit apparaissant ligne 27 de la précédente déclaration"
+msgstr "22 - Report du crédit apparaissant ligne 27 de la précédente déclaration"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "23 - Total deductible VAT"
 msgstr "23 - Total TVA déductible"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "24 - Of which deductible VAT on imports"
 msgstr "24 - Dont TVA déductible sur importations"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "25 - VAT credit (line 23 - line 16)"
 msgstr "25 - Crédit de TVA (ligne 23 - ligne 16)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "26 - Refund of credit claimed on form 3519"
 msgstr "26 - Remboursement de crédit demandé sur formulaire n° 3519"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "27 - Credit to carry forward (line 25 - line 26 - line AA)"
 msgstr "27 - Crédit de TVA à reporter (ligne 25 - ligne 26 - ligne AA)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "28 - Net VAT due"
 msgstr "28 - TVA nette due"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "29 - Similar taxes calculated on annex 3310-A-SD"
 msgstr "29 - Taxes assimilées calculées sur annexe n° 3310-A-SD"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "2C - Amounts to deduct, including holiday pay instalment"
 msgstr "2C - Sommes à imputer, y compris acompte congés"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "2E - Of which deductible VAT on petroleum products"
 msgstr "2E - Dont TVA déductible sur les produits pétroliers"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "3 - CURRENT RESULT BEFORE TAX (I - II + III - IV + V - VI)"
 msgstr "3 - RÉSULTAT COURANT AVANT IMPÔTS (I - II + III - IV + V - VI)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "32 - Total to pay (line 28 + line 29 + line Z5)"
 msgstr "32 - Total à payer (ligne 28 + ligne 29 + ligne Z5)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "4 - EXCEPTIONAL RESULT (VII - VIII)"
 msgstr "4 - RÉSULTAT EXCEPTIONNEL (VII - VIII)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "5B - Amounts to add, including holiday pay instalment"
 msgstr "5B - Sommes à ajouter, y compris acompte congés"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "9B - Reduced rate 10 %"
 msgstr "9B - Taux réduit 10 %"
 
 #. module: om_l10n_fr_reports
-#: model:ir.module.module,description:base.module_om_l10n_fr_reports
 msgid ""
 "The French financial statements of the Plan Comptable Général (ANC "
 "regulation 2014-03, basic system): the Bilan (assets gross, depreciation and"
@@ -217,7 +217,8 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_ca3.py:0
+#: code:addons/om_l10n_fr_reports/models/report_ca3.py
+#, python-format
 msgid ""
 "A VAT return is filed per company: this one is for %(company)s (with its "
 "branches) only."
@@ -227,7 +228,7 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_ca3.py:0
+#: code:addons/om_l10n_fr_reports/models/report_ca3.py
 msgid ""
 "A help to fill the official 3310-CA3 form on impots.gouv.fr: amounts in "
 "whole euros, as the form asks; nothing is filed from here."
@@ -238,57 +239,56 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "A. AMOUNT OF THE OPERATIONS CARRIED OUT"
 msgstr "A. MONTANT DES OPÉRATIONS RÉALISÉES"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "A1 - Sales, provision of services"
 msgstr "A1 - Ventes, prestations de services"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "A2 - Other taxable operations"
 msgstr "A2 - Autres opérations imposables"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "A3 - Intra-Community purchases of services"
 msgstr "A3 - Achats de prestations de services intracommunautaires"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "A4 - Imports (other than petroleum products)"
 msgstr "A4 - Importations (autres que les produits pétroliers)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
-msgid ""
-"A5 - Releases from a tax suspension regime (other than petroleum products)"
-msgstr ""
-"A5 - Sorties de régime fiscal suspensif (autres que les produits pétroliers)"
+#: code:addons/om_l10n_fr_reports/models/pcg.py
+msgid "A5 - Releases from a tax suspension regime (other than petroleum products)"
+msgstr "A5 - Sorties de régime fiscal suspensif (autres que les produits pétroliers)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "AA - VAT credit transferred to the head of the group (3310-CA3G)"
 msgstr "AA - Crédit de TVA transféré à la société tête de groupe (3310-CA3G)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "ASSETS"
 msgstr "ACTIF"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_bilan.py:0
+#: code:addons/om_l10n_fr_reports/models/report_bilan.py
+#, python-format
 msgid ""
 "Accounts out of the French chart of accounts, shown in other receivables or "
 "other liabilities by their balance: %(accounts)s."
@@ -298,77 +298,76 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Advances and down payments on intangible assets"
 msgstr "Avances et acomptes sur immobilisations incorporelles"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Advances and down payments on orders"
 msgstr "Avances et acomptes versés sur commandes"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Advances and down payments on tangible assets"
 msgstr "Avances et acomptes sur immobilisations corporelles"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Advances and down payments received on orders in progress"
 msgstr "Avances et acomptes reçus sur commandes en cours"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_bilan.py:0
+#: code:addons/om_l10n_fr_reports/models/report_bilan.py
+#, python-format
 msgid "As of %(date)s, compared with %(previous)s"
 msgstr "Au %(date)s, comparé au %(previous)s"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_bilan.py:0
+#: code:addons/om_l10n_fr_reports/models/report_bilan.py
 msgid "Assets and liabilities in the layout of the French chart of accounts."
-msgstr ""
-"L'actif et le passif selon la présentation du plan comptable français."
+msgstr "L'actif et le passif selon la présentation du plan comptable français."
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_bilan.py:0
+#: code:addons/om_l10n_fr_reports/models/report_bilan.py
 msgid "Assets before depreciation and impairment."
 msgstr "L'actif avant amortissements et dépréciations."
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "B. CALCULATION OF THE VAT TO PAY"
 msgstr "B. DÉCOMPTE DE LA TVA À PAYER"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "B1 - Release for consumption of petroleum products"
 msgstr "B1 - Mises à la consommation de produits pétroliers"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "B2 - Intra-Community acquisitions"
 msgstr "B2 - Acquisitions intracommunautaires"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
-msgid ""
-"B3 - Supplies of electricity, natural gas, heat or cooling taxable in France"
+#: code:addons/om_l10n_fr_reports/models/pcg.py
+msgid "B3 - Supplies of electricity, natural gas, heat or cooling taxable in France"
 msgstr ""
 "B3 - Livraisons d'électricité, de gaz naturel, de chaleur ou de froid "
 "imposables en France"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "B4 - Purchases from a taxable person not established in France"
 msgstr ""
 "B4 - Achats de biens ou de prestations de services réalisés auprès d'un "
@@ -376,21 +375,19 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "B5 - Adjustments"
 msgstr "B5 - Régularisations"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_bilan.py:0
-#: model:ir.actions.client,name:om_l10n_fr_reports.action_bilan
-#: model:ir.ui.menu,name:om_l10n_fr_reports.menu_bilan
+#: code:addons/om_l10n_fr_reports/models/report_bilan.py
 msgid "Balance Sheet (Bilan)"
 msgstr "Bilan"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Bank borrowings and debts (incl. bank overdrafts)"
 msgstr ""
 "Emprunts et dettes auprès des établissements de crédit (dont concours "
@@ -398,54 +395,53 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_ca3.py:0
+#: code:addons/om_l10n_fr_reports/models/report_ca3.py
 msgid "Base (excl. VAT)"
 msgstr "Base hors taxe"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Bond redemption premiums (IV)"
 msgstr "Primes de remboursement des obligations (IV)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Buildings"
 msgstr "Constructions"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Capitalised production"
 msgstr "Production immobilisée"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Cash at bank and in hand"
 msgstr "Disponibilités"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Change in inventories (goods for resale)"
 msgstr "Variation de stock (marchandises)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Change in inventories (raw materials and supplies)"
 msgstr "Variation de stock (matières premières et autres approvisionnements)"
 
 #. module: om_l10n_fr_reports
-#: model:ir.model,name:om_l10n_fr_reports.model_res_company
 msgid "Company"
 msgstr "Société"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid ""
 "Concessions, patents, licences, trademarks, processes, software and similar "
 "rights"
@@ -455,102 +451,95 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Convertible bonds"
 msgstr "Emprunts obligataires convertibles"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Credit"
 msgstr "Crédit"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Current assets"
 msgstr "Actif circulant"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Deductible VAT"
 msgstr "TVA déductible"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Deferred income"
 msgstr "Produits constatés d'avance"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Depreciation of fixed assets"
 msgstr "Dotations aux amortissements sur immobilisations"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_bilan.py:0
+#: code:addons/om_l10n_fr_reports/models/report_bilan.py
 msgid "Depreciation, impairment"
 msgstr "Amortissements, dépréciations"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Depreciation, impairment and provisions"
 msgstr "Dotations aux amortissements, dépréciations et provisions"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Development costs"
 msgstr "Frais de développement"
 
 #. module: om_l10n_fr_reports
-#: model:ir.model.fields,field_description:om_l10n_fr_reports.field_om_l10n_fr_bilan__display_name
-#: model:ir.model.fields,field_description:om_l10n_fr_reports.field_om_l10n_fr_ca3__display_name
-#: model:ir.model.fields,field_description:om_l10n_fr_reports.field_om_l10n_fr_income_statement__display_name
-#: model:ir.model.fields,field_description:om_l10n_fr_reports.field_om_l10n_fr_report__display_name
-#: model:ir.model.fields,field_description:om_l10n_fr_reports.field_res_company__display_name
 msgid "Display Name"
 msgstr "Nom d'affichage"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "E1 - Exports outside the EU"
 msgstr "E1 - Exportations hors UE"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "E2 - Other non-taxable operations"
 msgstr "E2 - Autres opérations non imposables"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "E3 - Distance sales taxable in another Member State"
 msgstr "E3 - Ventes à distance taxables dans un autre État membre"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "E4 - Imports (other than petroleum products)"
 msgstr "E4 - Importations (autres que les produits pétroliers)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
-msgid ""
-"E5 - Releases from a tax suspension regime (other than petroleum products)"
-msgstr ""
-"E5 - Sorties de régime fiscal suspensif (autres que les produits pétroliers)"
+#: code:addons/om_l10n_fr_reports/models/pcg.py
+msgid "E5 - Releases from a tax suspension regime (other than petroleum products)"
+msgstr "E5 - Sorties de régime fiscal suspensif (autres que les produits pétroliers)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid ""
 "E6 - Imports placed under a tax suspension regime (other than petroleum "
 "products)"
@@ -560,74 +549,73 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "EQUITY AND LIABILITIES"
 msgstr "PASSIF"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_bilan.py:0
+#: code:addons/om_l10n_fr_reports/models/report_bilan.py
 msgid "Earnings of the previous fiscal years, not allocated yet"
 msgstr "Résultats des exercices antérieurs, non encore affectés"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Employee profit-sharing (IX)"
 msgstr "Participation des salariés aux résultats (IX)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Equity"
 msgstr "Capitaux propres"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Equity method difference"
 msgstr "Écart d'équivalence"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Exceptional expenses"
 msgstr "Charges exceptionnelles"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Exceptional expenses (VIII)"
 msgstr "Charges exceptionnelles (VIII)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Exceptional income"
 msgstr "Produits exceptionnels"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Exceptional income (VII)"
 msgstr "Produits exceptionnels (VII)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "F1 - Intra-Community acquisitions"
 msgstr "F1 - Acquisitions intracommunautaires"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "F2 - Intra-Community supplies to a taxable person"
-msgstr ""
-"F2 - Livraisons intracommunautaires à destination d'une personne assujettie"
+msgstr "F2 - Livraisons intracommunautaires à destination d'une personne assujettie"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid ""
 "F3 - Supplies of electricity, natural gas, heat or cooling not taxable in "
 "France"
@@ -637,28 +625,25 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "F4 - Release for consumption of petroleum products"
 msgstr "F4 - Mises à la consommation de produits pétroliers"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
-msgid ""
-"F5 - Imports of petroleum products placed under a tax suspension regime"
-msgstr ""
-"F5 - Importations de produits pétroliers placées sous régime fiscal "
-"suspensif"
+#: code:addons/om_l10n_fr_reports/models/pcg.py
+msgid "F5 - Imports of petroleum products placed under a tax suspension regime"
+msgstr "F5 - Importations de produits pétroliers placées sous régime fiscal suspensif"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "F6 - Purchases free of tax"
 msgstr "F6 - Achats en franchise"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "F7 - Sales by a taxable person not established in France"
 msgstr ""
 "F7 - Ventes de biens ou prestations de services réalisées par un assujetti "
@@ -666,60 +651,55 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "F8 - Adjustments"
 msgstr "F8 - Régularisations"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "F9 - Internal operations between members of a single taxable person"
-msgstr ""
-"F9 - Opérations internes réalisées entre membres d'un assujetti unique"
+msgstr "F9 - Opérations internes réalisées entre membres d'un assujetti unique"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Financial assets"
 msgstr "Immobilisations financières"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Financial expenses"
 msgstr "Charges financières"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Financial income"
 msgstr "Produits financiers"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Fixed assets"
 msgstr "Actif immobilisé"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_fr.py:0
-#: model:ir.ui.menu,name:om_l10n_fr_reports.menu_france
+#: code:addons/om_l10n_fr_reports/models/report_fr.py
 msgid "France"
 msgstr "France"
 
 #. module: om_l10n_fr_reports
-#: model:ir.module.module,shortdesc:base.module_om_l10n_fr_reports
 msgid "France - Financial Statements (Bilan, Compte de résultat, CA3)"
 msgstr "France - États financiers (Bilan, Compte de résultat, CA3)"
 
 #. module: om_l10n_fr_reports
-#: model:ir.model,name:om_l10n_fr_reports.model_om_l10n_fr_bilan
 msgid "French Balance Sheet (Bilan)"
 msgstr "Bilan (France)"
 
 #. module: om_l10n_fr_reports
-#: model:ir.module.module,summary:base.module_om_l10n_fr_reports
 msgid ""
 "French Bilan and Compte de résultat in the layout of the Plan Comptable "
 "Général, and the lines of the 3310-CA3 VAT return, on screen with drill-down"
@@ -730,71 +710,69 @@ msgstr ""
 "des écritures et en PDF"
 
 #. module: om_l10n_fr_reports
-#: model:ir.model,name:om_l10n_fr_reports.model_om_l10n_fr_income_statement
 msgid "French Income Statement (Compte de résultat)"
 msgstr "Compte de résultat (France)"
 
 #. module: om_l10n_fr_reports
-#: model:ir.model,name:om_l10n_fr_reports.model_om_l10n_fr_report
 msgid "French Statement"
 msgstr "État financier français"
 
 #. module: om_l10n_fr_reports
-#: model:ir.model,name:om_l10n_fr_reports.model_om_l10n_fr_ca3
 msgid "French VAT Return (CA3)"
 msgstr "Déclaration de TVA (CA3)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_income.py:0
+#: code:addons/om_l10n_fr_reports/models/report_income.py
+#, python-format
 msgid "From %(start)s to %(end)s, compared with %(previous)s"
 msgstr "Du %(start)s au %(end)s, comparé à %(previous)s"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "From other securities and receivables of fixed assets"
 msgstr "D'autres valeurs mobilières et créances de l'actif immobilisé"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "From participating interests"
 msgstr "De participations"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Goods for resale"
 msgstr "Marchandises"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Goods in progress"
 msgstr "En-cours de production de biens"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Goodwill"
 msgstr "Fonds commercial"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_bilan.py:0
+#: code:addons/om_l10n_fr_reports/models/report_bilan.py
 msgid "Gross"
 msgstr "Brut"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Gross VAT"
 msgstr "TVA brute"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_ca3.py:0
+#: code:addons/om_l10n_fr_reports/models/report_ca3.py
 msgid ""
 "Help to fill the 3310-CA3 VAT return, from the tax grids of the French "
 "localization. Check the figures before filing them on impots.gouv.fr: "
@@ -806,78 +784,72 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_fr.py:0
+#: code:addons/om_l10n_fr_reports/models/report_fr.py
 msgid "Hide empty lines"
 msgstr "Masquer les lignes vides"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "I1 - Imports, standard rate 20 %"
 msgstr "I1 - Importations, taux normal 20 %"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "I2 - Imports, reduced rate 10 %"
 msgstr "I2 - Importations, taux réduit 10 %"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "I3 - Imports, reduced rate 8.5 %"
 msgstr "I3 - Importations, taux réduit 8,5 %"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "I4 - Imports, reduced rate 5.5 %"
 msgstr "I4 - Importations, taux réduit 5,5 %"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "I5 - Imports, reduced rate 2.1 %"
 msgstr "I5 - Importations, taux réduit 2,1 %"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "I6 - Imports, reduced rate 1.05 %"
 msgstr "I6 - Importations, taux réduit 1,05 %"
 
 #. module: om_l10n_fr_reports
-#: model:ir.model.fields,field_description:om_l10n_fr_reports.field_om_l10n_fr_bilan__id
-#: model:ir.model.fields,field_description:om_l10n_fr_reports.field_om_l10n_fr_ca3__id
-#: model:ir.model.fields,field_description:om_l10n_fr_reports.field_om_l10n_fr_income_statement__id
-#: model:ir.model.fields,field_description:om_l10n_fr_reports.field_om_l10n_fr_report__id
-#: model:ir.model.fields,field_description:om_l10n_fr_reports.field_res_company__id
 msgid "ID"
 msgstr "ID"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Impairment of current assets"
 msgstr "Dotations aux dépréciations sur actif circulant"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Impairment of fixed assets"
 msgstr "Dotations aux dépréciations sur immobilisations"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_income.py:0
-#: model:ir.actions.client,name:om_l10n_fr_reports.action_income_statement
-#: model:ir.ui.menu,name:om_l10n_fr_reports.menu_income_statement
+#: code:addons/om_l10n_fr_reports/models/report_income.py
 msgid "Income Statement (Compte de résultat)"
 msgstr "Compte de résultat"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_income.py:0
+#: code:addons/om_l10n_fr_reports/models/report_income.py
+#, python-format
 msgid ""
 "Income and expense accounts out of the French chart of accounts, shown in "
 "other income or other expenses: %(accounts)s."
@@ -887,76 +859,76 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_income.py:0
-msgid ""
-"Income and expenses by nature in the layout of the French chart of accounts."
+#: code:addons/om_l10n_fr_reports/models/report_income.py
+msgid "Income and expenses by nature in the layout of the French chart of accounts."
 msgstr ""
 "Les charges et les produits par nature selon la présentation du plan "
 "comptable français."
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_bilan.py:0
+#: code:addons/om_l10n_fr_reports/models/report_bilan.py
 msgid "Income and expenses of the fiscal year"
 msgstr "Produits et charges de l'exercice"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Income tax (X)"
 msgstr "Impôts sur les bénéfices (X)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Intangible assets"
 msgstr "Immobilisations incorporelles"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Intangible assets in progress"
 msgstr "Immobilisations incorporelles en cours"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Interest and similar charges"
 msgstr "Intérêts et charges assimilées"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Intermediate and finished products"
 msgstr "Produits intermédiaires et finis"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Inventories and work in progress"
 msgstr "Stocks et en-cours"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Investment grants"
 msgstr "Subventions d'investissement"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_fr.py:0
+#: code:addons/om_l10n_fr_reports/models/report_fr.py
 msgid "Item"
 msgstr "Poste"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Land"
 msgstr "Terrains"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_income.py:0
+#: code:addons/om_l10n_fr_reports/models/report_income.py
+#, python-format
 msgid ""
 "Layout of the Plan Comptable Général (ANC regulation 2014-03 as amended by "
 "regulation 2022-06, fiscal years beginning on or after 1 January 2025), "
@@ -970,7 +942,8 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_income.py:0
+#: code:addons/om_l10n_fr_reports/models/report_income.py
+#, python-format
 msgid ""
 "Layout of the Plan Comptable Général (ANC regulation 2014-03), basic system,"
 " by nature. Amounts in %(currency)s."
@@ -980,7 +953,8 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_bilan.py:0
+#: code:addons/om_l10n_fr_reports/models/report_bilan.py
+#, python-format
 msgid ""
 "Layout of the Plan Comptable Général (ANC regulation 2014-03), basic system."
 " Amounts in %(currency)s."
@@ -990,31 +964,32 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_fr.py:0
+#: code:addons/om_l10n_fr_reports/models/report_fr.py
+#, python-format
 msgid "Left out, not on the French chart of accounts: %(companies)s."
 msgstr "Non incluses, hors plan comptable français : %(companies)s."
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Legal reserve"
 msgstr "Réserve légale"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Liabilities"
 msgstr "Dettes"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_ca3.py:0
+#: code:addons/om_l10n_fr_reports/models/report_ca3.py
 msgid "Line of the form"
 msgstr "Ligne du formulaire"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_fr.py:0
+#: code:addons/om_l10n_fr_reports/models/report_fr.py
 msgid ""
 "Lines without amount in any column are not shown; headings and totals are "
 "always shown."
@@ -1024,552 +999,550 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Loan issue costs to be spread (III)"
 msgstr "Frais d'émission d'emprunt à étaler (III)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Loans"
 msgstr "Prêts"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Marketable securities"
 msgstr "Valeurs mobilières de placement"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Negative exchange differences"
 msgstr "Différences négatives de change"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_bilan.py:0
+#: code:addons/om_l10n_fr_reports/models/report_bilan.py
 msgid "Net"
 msgstr "Net"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Net charges on disposals of marketable securities"
 msgstr "Charges nettes sur cessions de valeurs mobilières de placement"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Net income on disposals of marketable securities"
 msgstr "Produits nets sur cessions de valeurs mobilières de placement"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Net turnover"
 msgstr "Chiffre d'affaires net"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Non-taxable operations"
 msgstr "Opérations non imposables"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "On capital operations"
 msgstr "Sur opérations en capital"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "On management operations"
 msgstr "Sur opérations de gestion"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Operating expenses"
 msgstr "Charges d'exploitation"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Operating grants"
 msgstr "Subventions d'exploitation"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Operating income"
 msgstr "Produits d'exploitation"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Other bonds"
 msgstr "Autres emprunts obligataires"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Other borrowings and financial debts"
 msgstr "Emprunts et dettes financières divers"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Other equity (I bis)"
 msgstr "Autres fonds propres (I bis)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Other expenses"
 msgstr "Autres charges"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Other financial assets"
 msgstr "Autres immobilisations financières"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Other income"
 msgstr "Autres produits"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Other intangible assets"
 msgstr "Autres immobilisations incorporelles"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Other interest and similar income"
 msgstr "Autres intérêts et produits assimilés"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Other liabilities"
 msgstr "Autres dettes"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Other long-term investments"
 msgstr "Autres titres immobilisés"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Other purchases and external charges"
 msgstr "Autres achats et charges externes"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Other receivables"
 msgstr "Autres créances"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Other reserves"
 msgstr "Autres réserves"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Other tangible assets"
 msgstr "Autres immobilisations corporelles"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "P1 - Petroleum products, standard rate 20 %"
 msgstr "P1 - Produits pétroliers, taux normal 20 %"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "P2 - Petroleum products, reduced rate 13 %"
 msgstr "P2 - Produits pétroliers, taux réduit 13 %"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "PROFIT OR LOSS (total income - total expenses)"
 msgstr "BÉNÉFICE OU PERTE (total des produits - total des charges)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Participating interests"
 msgstr "Participations"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Payables on fixed assets and related accounts"
 msgstr "Dettes sur immobilisations et comptes rattachés"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Positive exchange differences"
 msgstr "Différences positives de change"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Prepaid expenses"
 msgstr "Charges constatées d'avance"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Profit or loss for the year"
 msgstr "Résultat de l'exercice (bénéfice ou perte)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Provisions"
 msgstr "Provisions"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Provisions for charges"
 msgstr "Provisions pour charges"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Provisions for risks"
 msgstr "Provisions pour risques"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Provisions for risks and charges"
 msgstr "Dotations aux provisions pour risques et charges"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Purchases of goods for resale"
 msgstr "Achats de marchandises"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Purchases of raw materials and other supplies"
 msgstr "Achats de matières premières et autres approvisionnements"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Raw materials and other supplies"
 msgstr "Matières premières, approvisionnements"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Receivables"
 msgstr "Créances"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Receivables from participating interests"
 msgstr "Créances rattachées à des participations"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Regulated provisions"
 msgstr "Provisions réglementées"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Regulated reserves"
 msgstr "Réserves réglementées"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Reserves"
 msgstr "Réserves"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Retained earnings"
 msgstr "Report à nouveau"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Revaluation differences"
 msgstr "Écarts de réévaluation"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Reversals of depreciation, impairment and provisions"
 msgstr "Reprises sur amortissements, dépréciations et provisions"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
-msgid ""
-"Reversals of depreciation, impairment and provisions, expense transfers"
+#: code:addons/om_l10n_fr_reports/models/pcg.py
+msgid "Reversals of depreciation, impairment and provisions, expense transfers"
 msgstr ""
 "Reprises sur amortissements, dépréciations et provisions, transferts de "
 "charges"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Reversals of impairment and provisions"
 msgstr "Reprises sur dépréciations et provisions"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Reversals of impairment and provisions, expense transfers"
 msgstr "Reprises sur dépréciations et provisions, transferts de charges"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Sales of goods for resale"
 msgstr "Ventes de marchandises"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Services in progress"
 msgstr "En-cours de production de services"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Share capital or individual capital"
 msgstr "Capital social ou individuel"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Share of loss borne or profit transferred (IV)"
 msgstr "Quotes-parts de perte supportée ou de bénéfice transféré (IV)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Share of profit allocated or loss transferred (III)"
 msgstr "Quotes-parts de bénéfice attribué ou de perte transférée (III)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Share, merger and contribution premiums"
 msgstr "Primes d'émission, de fusion, d'apport"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Social security charges"
 msgstr "Charges sociales"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Sold production - goods"
 msgstr "Production vendue - biens"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Sold production - services"
 msgstr "Production vendue - services"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Start-up costs"
 msgstr "Frais d'établissement"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Statutory or contractual reserves"
 msgstr "Réserves statutaires ou contractuelles"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Stored production"
 msgstr "Production stockée"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Subscribed capital called, not paid"
 msgstr "Capital souscrit appelé, non versé"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Subscribed capital uncalled (0)"
 msgstr "Capital souscrit non appelé (0)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "T1 - Operations in the overseas departments taxable at 1.75 %"
-msgstr ""
-"T1 - Opérations réalisées dans les DOM et imposables au taux de 1,75 %"
+msgstr "T1 - Opérations réalisées dans les DOM et imposables au taux de 1,75 %"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "T2 - Operations in the overseas departments taxable at 1.05 %"
-msgstr ""
-"T2 - Opérations réalisées dans les DOM et imposables au taux de 1,05 %"
+msgstr "T2 - Opérations réalisées dans les DOM et imposables au taux de 1,05 %"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "T3 - Operations in Corsica taxable at 10 %"
 msgstr "T3 - Opérations réalisées en Corse et imposables au taux de 10 %"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "T4 - Operations in Corsica taxable at 2.1 %"
 msgstr "T4 - Opérations réalisées en Corse et imposables au taux de 2,1 %"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "T5 - Operations in Corsica taxable at 0.9 %"
 msgstr "T5 - Opérations réalisées en Corse et imposables au taux de 0,9 %"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "T6 - Operations in mainland France taxable at 2.1 %"
 msgstr "T6 - Opérations réalisées en France continentale au taux de 2,1 %"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "T7 - VAT withheld on copyright"
 msgstr "T7 - Retenue de TVA sur droits d'auteur"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "TD - VAT due (line 16 - line 23)"
 msgstr "TD - TVA due (ligne 16 - ligne 23)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "TOTAL (I)"
 msgstr "TOTAL (I)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "TOTAL (II)"
 msgstr "TOTAL (II)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "TOTAL (III)"
 msgstr "TOTAL (III)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "TOTAL ASSETS (0 to V)"
 msgstr "TOTAL GÉNÉRAL DE L'ACTIF (0 à V)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "TOTAL EQUITY AND LIABILITIES (I to IV)"
 msgstr "TOTAL GÉNÉRAL DU PASSIF (I à IV)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "TOTAL EXPENSES (II + IV + VI + VIII + IX + X)"
 msgstr "TOTAL DES CHARGES (II + IV + VI + VIII + IX + X)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "TOTAL INCOME (I + III + V + VII)"
 msgstr "TOTAL DES PRODUITS (I + III + V + VII)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Tangible assets"
 msgstr "Immobilisations corporelles"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Tangible assets in progress"
 msgstr "Immobilisations corporelles en cours"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Tax and social security liabilities"
 msgstr "Dettes fiscales et sociales"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Tax due"
 msgstr "TVA due"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Taxable operations (excl. VAT)"
 msgstr "Opérations imposables (H.T.)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Taxes, duties and similar payments"
 msgstr "Impôts, taxes et versements assimilés"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Technical installations, industrial equipment and tools"
 msgstr "Installations techniques, matériel et outillage industriels"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_ca3.py:0
+#: code:addons/om_l10n_fr_reports/models/report_ca3.py
+#, python-format
 msgid ""
 "The CA3 return follows the French tax grids: %(company)s does not use the "
 "French chart of accounts. Choose a company with a French chart of accounts "
@@ -1581,7 +1554,8 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_bilan.py:0
+#: code:addons/om_l10n_fr_reports/models/report_bilan.py
+#, python-format
 msgid ""
 "The assets and the liabilities differ by %(amount)s: check the accounts out "
 "of the chart."
@@ -1591,7 +1565,7 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_ca3.py:0
+#: code:addons/om_l10n_fr_reports/models/report_ca3.py
 msgid "The lines of the 3310-CA3 VAT return, from the French tax grids."
 msgstr ""
 "Les lignes de la déclaration de TVA 3310-CA3, à partir des grilles de taxes "
@@ -1599,7 +1573,8 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_fr.py:0
+#: code:addons/om_l10n_fr_reports/models/report_fr.py
+#, python-format
 msgid ""
 "This report follows the French chart of accounts (Plan Comptable Général): "
 "%(companies)s does not use it. Choose a company with a French chart of "
@@ -1611,110 +1586,137 @@ msgstr ""
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Total exceptional expenses (VIII)"
 msgstr "Total des charges exceptionnelles (VIII)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Total exceptional income (VII)"
 msgstr "Total des produits exceptionnels (VII)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Total financial expenses (VI)"
 msgstr "Total des charges financières (VI)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Total financial income (V)"
 msgstr "Total des produits financiers (V)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Total operating expenses (II)"
 msgstr "Total des charges d'exploitation (II)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Total operating income (I)"
 msgstr "Total des produits d'exploitation (I)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Trade payables and related accounts"
 msgstr "Dettes fournisseurs et comptes rattachés"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Trade receivables and related accounts"
 msgstr "Clients et comptes rattachés"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Translation differences - assets (V)"
 msgstr "Écarts de conversion actif (V)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Translation differences - liabilities (IV)"
 msgstr "Écarts de conversion passif (IV)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Treasury instruments"
 msgstr "Instruments de trésorerie"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_ca3.py:0
+#: code:addons/om_l10n_fr_reports/models/report_ca3.py
 msgid "VAT"
 msgstr "TVA"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_ca3.py:0
-#: model:ir.actions.client,name:om_l10n_fr_reports.action_ca3
-#: model:ir.ui.menu,name:om_l10n_fr_reports.menu_ca3
+#: code:addons/om_l10n_fr_reports/models/report_ca3.py
 msgid "VAT Return (CA3)"
 msgstr "Déclaration de TVA (CA3)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/pcg.py:0
+#: code:addons/om_l10n_fr_reports/models/pcg.py
 msgid "Wages and salaries"
 msgstr "Salaires et traitements"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_income.py:0
+#: code:addons/om_l10n_fr_reports/models/report_income.py
 msgid "Year N"
 msgstr "Exercice N"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_bilan.py:0
+#: code:addons/om_l10n_fr_reports/models/report_bilan.py
+#, python-format
 msgid "Year N (%s)"
 msgstr "Exercice N (%s)"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_income.py:0
+#: code:addons/om_l10n_fr_reports/models/report_income.py
 msgid "Year N-1"
 msgstr "Exercice N-1"
 
 #. module: om_l10n_fr_reports
 #. odoo-python
-#: code:addons/om_l10n_fr_reports/models/report_bilan.py:0
+#: code:addons/om_l10n_fr_reports/models/report_bilan.py
+#, python-format
 msgid "Year N-1 (%s)"
 msgstr "Exercice N-1 (%s)"
+
+#. module: om_l10n_fr_reports
+#. odoo-python
+msgid "Review CA3 rounding for companies with branches before closing."
+msgstr ""
+"Vérifiez les arrondis de la CA3 des sociétés ayant des succursales avant la "
+"liquidation."
+
+#. module: om_l10n_fr_reports
+#. odoo-python
+msgid "Review the refund or credit allocation before closing the CA3."
+msgstr ""
+"Vérifiez le remboursement ou l’affectation du crédit avant la liquidation de"
+" la CA3."
+
+#. module: om_l10n_fr_reports
+msgid "Tax Period Closing"
+msgstr "Clôture de la période fiscale"
+
+#. module: om_l10n_fr_reports
+#. odoo-python
+msgid ""
+"The CA3 carryover differs from the accounting credit. Review the previous "
+"return first."
+msgstr ""
+"Le crédit reporté sur la CA3 diffère du crédit comptable. Vérifiez d’abord "
+"la déclaration précédente."
