@@ -58,7 +58,7 @@
                 <filter string="Date" name="filter_date" date="date"/>
                 <group>
                     <filter string="Asset" name="group_asset" context="{'group_by': 'asset_id'}"/>
-                    <filter string="Category" name="group_category" context="{'group_by': 'category_id'}"/>
+                    <filter string="Asset Category" name="group_category" context="{'group_by': 'category_id'}"/>
                     <filter string="Fiscal Year" name="group_year" context="{'group_by': 'date:year'}"/>
                 </group>
             </search>
